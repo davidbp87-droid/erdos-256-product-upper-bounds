@@ -15,7 +15,7 @@ OEIS/web/Zenodo searches). PARTIAL finite result only: it does not
 estimate the growth of f(n), is not a complete solution, and the problem
 carries no prize in the sources checked.
 
-Repository: (publication pending)
+Repository:
 Proposed repo name: erdos-256-product-upper-bounds
 
 Signed: David Balsa <davidbp87@gmail.com>
@@ -24,3 +24,5 @@ AI disclosure: produced with Muse (Meta) Spark 1.3, including adversarial
 checks (known-value controls for n=4,5,6,7; an independent
 standard-library verifier; negative controls). David Balsa authorized
 this work and did not personally check the mathematics. Not peer reviewed.
+
+Package: https://github.com/davidbp87-droid/erdos-256-product-upper-bounds
