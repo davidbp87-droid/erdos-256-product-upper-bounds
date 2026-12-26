@@ -1,5 +1,8 @@
 # Submission — Erdős Problem #256 (PARTIAL, finite)
 
+> **Correction / citation update (2026-12-26).** Novelty is **not established** (submission z0kd85). Before calling these bounds new, they must be compared with the literature on norms of pure products. All novelty wording below is softened/withdrawn: these are explicit bounds whose priority relative to that literature is unchecked. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 Explicit upper bounds f(7) ≤ 10.297419, f(8) ≤ 10.517365,
 f(9) ≤ 12.799100, f(10) ≤ 14.359846, f(11) ≤ 17.367413,
 f(12) ≤ 21.069193 for
